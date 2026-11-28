@@ -1,6 +1,6 @@
 # 🚀 Manual Rápido de Uso — Simulador de Voo (RocketPy)
 
-## Programadores:
+## Desenvolvedores:
 
 * Carlos V.
 * Henrique F. L.
@@ -21,8 +21,9 @@ pip install rocketpy==1.13.0
 ## 1. Pré-requisitos e Boas Práticas
 
 * **Execução:** Execute o arquivo `main.py` via terminal Python, garantindo que o diretório de execução seja o mesmo onde estão as pastas do projeto.
+* **Pastas operacionais:** o programa criará no ambiente de execução, automaticamente,  as pastas:`RESULTADOS_SIMULACAO`, `Peças` e `Foguetes_repertorio`. Onde ficaram os dicionários python utilizados.
 * **Integridade dos Arquivos:** Não modifique ou apague as pastas `Peças` e `Foguetes`.
-* **Backup:** Todos os dados e gráficos são salvos na pasta `RESULTADOS_SIMULACAO` e **são sobrescritos a cada nova execução**. Salve uma cópia antes de rodar novamente.
+* **Backup:** Todos os resultados e gráficos são salvos na pasta `RESULTADOS_SIMULACAO` e **são sobrescritos a cada nova execução**. Salve uma cópia antes de rodar novamente.
 * **Gráficos:** Sempre feche as janelas de gráficos exibidas na tela para que a execução do código continue.
 
 ---
@@ -117,10 +118,11 @@ Definido para 'kind' o parabolic
 Nome do novo arquivo (letras, números, _ ou -): teste_apagar
 Nose (ogiva): 'teste_apagar' carregado.
 ```
+❕**Aviso:** caso nenhuma peça esteja pré cadastrada, o programa ativará a função automaticamente.
+
+⚠️ **Atenção:** Para motores personalizados, salve a curva de empuxo (em formato CSV) na pasta `/Peças/curvas_propulsao_motores` e renomeie a extensão do arquivo de *`.csv` para `.eng`.* Caso o arquivo da curva não seja inserido, ou esteja em outro formato, o **programa encerra automaticamente.**
 
 4. **Salvamento:** Dê um nome ao arquivo (sem espaços ou caracteres especiais) para salvar o foguete montado.
-
-⚠️ **Atenção:** Para motores personalizados, salve a curva de empuxo (em formato CSV) na pasta `/Peças/curvas_propulsao_motores` e renomeie a extensão do arquivo de *`.csv` para `.eng`.*
 
 ---
 
