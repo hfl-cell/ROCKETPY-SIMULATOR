@@ -119,7 +119,7 @@ Definido para 'kind' o parabolic
 Nome do novo arquivo (letras, números, _ ou -): teste_apagar
 Nose (ogiva): 'teste_apagar' carregado.
 ```
-❕**Aviso:** caso nenhuma peça esteja pré cadastrada, o programa ativará a função automaticamente.
+❗**Aviso:** caso nenhuma peça esteja pré cadastrada, o programa ativará a função automaticamente.
 
 ⚠️ **Atenção:** Para motores personalizados, salve a curva de empuxo (em formato CSV) na pasta `/Peças/curvas_propulsao_motores` e renomeie a extensão do arquivo de *`.csv` para `.eng`.* Caso o arquivo da curva não seja inserido, ou esteja em outro formato, o **programa encerra automaticamente.**
 
@@ -149,3 +149,5 @@ Velocidade de saída da rampa: 6.43 m/s
 ```
 
 3. **Finalização:** Pressione `ENTER` para gerar e salvar os gráficos finais de trajetória na pasta `RESULTADOS_SIMULACAO`.
+
+❗**Aviso:* Dependendo das configurações do foguete, a simulação pode divergir. Nesse caso, o programa encerrará automaticamente.
