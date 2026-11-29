@@ -20,7 +20,7 @@ pip install rocketpy==1.13.0
 
 ## 1. Pré-requisitos e Boas Práticas
 
-* **Execução:** Execute o arquivo `main.py` via terminal Python, garantindo que o diretório de execução seja o mesmo onde estão as pastas do projeto.
+* **Execução:** Execute o arquivo `main.py` via terminal Python, garantindo que o diretório de execução seja o mesmo onde estão as pastas do projeto e os arquivos `entrada.py` e `banco_dados.py`
 * **Pastas operacionais:** o programa criará no ambiente de execução, automaticamente,  as pastas:`RESULTADOS_SIMULACAO`, `Peças` e `Foguetes_repertorio`. Onde ficaram os dicionários python utilizados.
 * **Integridade dos Arquivos:** Não modifique ou apague as pastas `Peças` e `Foguetes`.
 * **Backup:** Todos os resultados e gráficos são salvos na pasta `RESULTADOS_SIMULACAO` e **são sobrescritos a cada nova execução**. Salve uma cópia antes de rodar novamente.
