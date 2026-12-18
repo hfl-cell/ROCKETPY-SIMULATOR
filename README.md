@@ -31,7 +31,7 @@ pip install rocketpy==1.13.0
 ## 2. Passo a Passo da Simulação
 
 Link para o vídeo demonstrativo de uso: 
-```base
+```bash
 https://youtu.be/nFE1nzfMWz4
 ```
 
