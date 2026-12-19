@@ -1,4 +1,4 @@
-#Avisos e Orientações
+# Avisos e Orientações
 
 print("---ROCKET.PY SIMULATOR---")
 print("\nSimulador da dinâmica do voo de foguetes de espaço-modelismo baseado na biblioteca rocket.py")
